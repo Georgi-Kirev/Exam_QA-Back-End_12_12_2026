@@ -22,7 +22,7 @@ jobs:
         run: dotnet restore StorySpoilerApiTests/StorySpoilerApiTests.csproj
 
       - name: Build the solution
-        run: dotnet build StorySpoilerApiTests/StorySpoilerApiTests.csproj --no-restore --configuration Release
+        run: dotnet build StorySpoilerApiTests.sln --no-restore --configuration Release
 
       - name: Run all tests
         run: dotnet test StorySpoilerApiTests/StorySpoilerApiTests.csproj --no-build --configuration Release --logger "console;verbosity=detailed"
