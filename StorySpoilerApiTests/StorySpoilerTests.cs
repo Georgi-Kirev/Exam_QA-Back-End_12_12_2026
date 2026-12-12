@@ -1,8 +1,8 @@
-﻿using System.Net;
-using System.Text.Json;
-using RestSharp;
+﻿using RestSharp;
 using RestSharp.Authenticators;
 using StorySpoilerApiTests.DTO;
+using System.Net;
+using System.Text.Json;
 
 namespace StorySpoilerApiTests
 {
